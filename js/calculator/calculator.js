@@ -1,0 +1,21 @@
+const add = function(a, b) {
+  return a + b;
+};
+
+const subtract = function(a, b) {
+  return a - b;
+};
+
+function divide(a, b) {
+  if (b === 0) {
+    throw new Error('No se puede dividir entre cero');
+  }
+  return a / b;
+}
+
+function multiplica(a, b) {
+  return a * b;
+}
+
+
+module.exports = { add, subtract, divide, multiplica };
